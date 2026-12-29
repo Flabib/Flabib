@@ -1,42 +1,7 @@
-## **Fahdi Labib**
+## Halo, saya Fahdi Labib
 
-**Full-Stack Developer | Machine Learning & Computer Vision Researcher**
+Saya suka ngoding dan ngulik, kebanyakan aplikasi web. Seringnya berawal dari penasaran.
 
-### **Ringkasan Profesional**
+Saya lulusan S2 Informatika Telkom University. Waktu kuliah, saya mengerjakan sistem pemantauan kesehatan jembatan dengan computer vision.
 
-Seorang **Full-Stack Developer** yang saat ini mengabdi sebagai staf di **UPT TIK UIN Siber Syekh Nurjati Cirebon**. Memiliki latar belakang akademis yang kuat dengan gelar **Magister Informatika (S2)** dari **Telkom University**. Memiliki spesialisasi dalam pengembangan sistem berbasis web dan penelitian di bidang *Artificial Intelligence*, khususnya *Computer Vision*.
-
----
-
-### **Pendidikan**
-
-* **S2 Informatika – Telkom University**
-* **Fokus Penelitian:** Machine Learning & Computer Vision.
-* **Proyek Utama:** Pengembangan *Bridge Structural Health Monitoring System* (Sistem Pemantauan Kesehatan Struktur Jembatan) berbasis teknologi Computer Vision.
-
-
-
----
-
-### **Pengalaman Kerja**
-
-* **Staf IT (Full-Stack Developer)**
-* **UPT TIK UIN Siber Syekh Nurjati Cirebon**
-* Bertanggung jawab dalam pengembangan dan pengelolaan infrastruktur serta aplikasi digital di lingkungan universitas.
-
-
-
----
-
-### **Keahlian Teknis**
-
-* **Development:** Full-Stack Web Development.
-* **AI/ML:** Machine Learning, Computer Vision, Image Processing.
-* **Research:** Structural Health Monitoring Systems.
-
----
-
-### **Proyek Unggulan**
-
-> **Bridge Structural Health Monitoring System**
-> Sebuah sistem inovatif yang memanfaatkan teknik *Computer Vision* untuk memantau dan menganalisis kesehatan struktur jembatan secara otomatis dan akurat.
+Sekarang computer vision dan machine learning masih jadi bahan ngulik. Catatannya saya tulis di [fahdilabib.com](https://fahdilabib.com).
